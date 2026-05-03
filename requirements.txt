@@ -1,0 +1,8 @@
+flask
+flask-sqlalchemy
+flask-migrate
+flask-jwt-extended
+mysql-connector-python
+flask-cors
+python-dotenv
+twilio
